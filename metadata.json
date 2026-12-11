@@ -1,0 +1,8 @@
+{
+  "name": "Santo Barril ",
+  "description": "Instantly send pre-formatted restaurant menu messages directly through WhatsApp with a single tap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
